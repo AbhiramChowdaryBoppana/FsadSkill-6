@@ -2,7 +2,7 @@ package com.skill5;
 
 import org.springframework.stereotype.Component;
 
-@Component
+@Componen122t
 public class Certification {
 
     private int id = 501;
